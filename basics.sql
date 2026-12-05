@@ -1,19 +1,28 @@
 -- #to creeate a database
 -- CREATE DATABSE company
+
 -- connect to the DATABSE
 -- \c company
+
 -- FOR CREATING A TABLE 
 -- CREATE TABLE students (
 --     id INTEGER,
 --     name VARCHAR(50),
 --     age INTEGER
 -- );
+
 -- to view the table structure you can use this
 -- \d students
+
 -- insert data into a table
 -- INSERT INTO students(id,name,age)
 -- VALUES(1.'Ridha',17);
+
 -- to retrive data from the database
 -- SELECT * FROM students;
+
 -- to select a specific item from a table
 -- SELECT name FROM students;
+
+-- to select multiple items from the table
+-- SELECT name,age FROM students;
