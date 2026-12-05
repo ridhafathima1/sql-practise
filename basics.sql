@@ -10,3 +10,6 @@
 -- );
 -- to view the table structure you can use this
 -- \d students
+-- insert data into a table
+-- INSERT INTO students(id,name,age)
+-- VALUES(1.'Ridha',17);
