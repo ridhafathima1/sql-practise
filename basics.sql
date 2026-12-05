@@ -1,4 +1,10 @@
--- -- -- #to creeate a database
--- -- CREATE DATABSE company
+-- #to creeate a database
+-- CREATE DATABSE company
 -- connect to the DATABSE
 -- \c company
+-- FOR CREATING A TABLE 
+-- CREATE TABLE students (
+--     id INTEGER,
+--     name VARCHAR(50),
+--     age INTEGER
+-- );
