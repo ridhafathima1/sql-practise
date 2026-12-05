@@ -8,3 +8,5 @@
 --     name VARCHAR(50),
 --     age INTEGER
 -- );
+-- to view the table structure you can use this
+-- \d students
