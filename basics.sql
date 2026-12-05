@@ -26,3 +26,7 @@
 
 -- to select multiple items from the table
 -- SELECT name,age FROM students;
+
+using WHERE to retrive a record that stasfies a specific condition
+SELECT * FROM students
+WHERE age=17;
