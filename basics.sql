@@ -1,0 +1,2 @@
+-- -- #to creeate a database
+-- CREATE DATABSE company
