@@ -1,2 +1,4 @@
--- -- #to creeate a database
--- CREATE DATABSE company
+-- -- -- #to creeate a database
+-- -- CREATE DATABSE company
+-- connect to the DATABSE
+-- \c company
