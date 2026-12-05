@@ -34,3 +34,11 @@
 -- to retrive record using comparison operators
 -- SELECT * FROM students
 -- WHERE age<18;
+
+-- inserted another value into the table
+-- INSERT INTO students(id,name,age)
+-- VALUES(2,'Raniya',21);
+
+-- to take record which is not equal to one condition
+-- SELECT * FROM students
+-- WHERE age!=21;
