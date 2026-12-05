@@ -15,3 +15,5 @@
 -- VALUES(1.'Ridha',17);
 -- to retrive data from the database
 -- SELECT * FROM students;
+-- to select a specific item from a table
+-- SELECT name FROM students;
