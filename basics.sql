@@ -124,3 +124,9 @@
 -- SELECT departments,AVG(age)
 -- FROM students
 -- GROUP BY departments;
+
+-- to group by minimum of age in each department
+-- SELECT departments,MIN(age)
+-- FROM students
+-- GROUP BY departments;
+
