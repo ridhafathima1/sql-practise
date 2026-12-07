@@ -164,3 +164,9 @@
 -- FROM students
 -- GROUP BY departments
 -- HAVING MAX(age)>40;
+
+Find the departments that have more than one student AND an average age greater than 30.
+-- SELECT departments,AVG(age),COUNT(*)
+-- FROM students
+-- GROUO BY departments
+-- HAVING AVG(age)>30,COUNT(*)>1;
