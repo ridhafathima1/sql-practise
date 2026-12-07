@@ -89,3 +89,12 @@
 -- SELECT COUNT(DISTINCT departments)
 -- FROM students;
 
+-- to update the existing data in table 
+-- UPDATE students 
+-- SET id=6
+-- WHERE name='shaza';
+
+-- to find sum of the age
+-- SELECT SUM(age)
+-- FROM students;
+
