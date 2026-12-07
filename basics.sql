@@ -47,7 +47,10 @@
 -- SELECT * FROM students
 -- WHERE age=17 AND departments='computer commerce';
 
-
 -- using logical or in sql
 -- SELECT * FROM students
 -- WHERE age=17 or age=21;
+
+-- using logical not in sql
+-- SELECT * FROM students
+-- WHERE NOT depatments='humanities';
