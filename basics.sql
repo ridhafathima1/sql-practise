@@ -114,3 +114,8 @@
 -- SELECT depatment,COUNT(*)
 -- FROM students
 -- GROUP BY departments
+
+-- to group by sum of age
+-- SELECT departments,SUM(age)
+-- FROM students
+-- GROUP BY departments
