@@ -109,3 +109,8 @@
 -- to find maximum of age
 -- SELECT MAX(age)
 -- FROM students;
+
+-- to group by count of departments
+-- SELECT depatment,COUNT(*)
+-- FROM students
+-- GROUP BY departments
