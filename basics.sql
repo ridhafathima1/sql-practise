@@ -141,3 +141,8 @@
 -- GROUP BY departments
 -- HAVING COUNT(*)>1;
 
+-- using having group by avergae students age is greater than 30
+-- SELECT departments,AVG(age)
+-- FROM students
+-- GROUP BY departments
+-- HAVING AVG(age)>30;
