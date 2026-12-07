@@ -59,3 +59,7 @@
 -- SELECT 8 FROM students
 -- WHERE age BETWEEN 17 AND 50
 -- it includes both boundary values also
+
+-- using IN in sql
+-- SELECT * FROM students
+-- WHERE department IN ('commerce','humanities');
