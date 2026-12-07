@@ -85,6 +85,7 @@
 -- SELECT COUNT(age)
 -- DROM students;
 
-to only get unique values from a table 
-SELECT COUNT(DISTINCT departments)
-FROM students;
+-- to only get unique values count  from a table 
+-- SELECT COUNT(DISTINCT departments)
+-- FROM students;
+
