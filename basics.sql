@@ -101,3 +101,7 @@
 -- to find average of the age
 -- SELECT AVG(age)
 -- FROM students;
+
+-- to find minimum of age
+-- SELECT MIN(age)
+-- FROM students;
