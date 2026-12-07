@@ -98,3 +98,6 @@
 -- SELECT SUM(age)
 -- FROM students;
 
+-- to find average of the age
+-- SELECT AVG(age)
+-- FROM students;
