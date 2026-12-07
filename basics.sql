@@ -105,3 +105,7 @@
 -- to find minimum of age
 -- SELECT MIN(age)
 -- FROM students;
+
+-- to find maximum of age
+-- SELECT MAX(age)
+-- FROM students;
