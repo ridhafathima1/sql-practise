@@ -75,3 +75,8 @@
 -- using order by descending in sql
 -- SELECT * FROM students
 -- ORDER BY AGE DESC;
+
+-- to count how many students in a table
+-- SELECT COUNT(*)
+-- FROM students
+-- it includes null values also
