@@ -63,3 +63,7 @@
 -- using IN in sql
 -- SELECT * FROM students
 -- WHERE department IN ('commerce','humanities');
+
+-- using LIKE in sql
+-- SELECT * FROM students
+-- WHERE name LIKE '%s';
