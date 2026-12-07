@@ -84,3 +84,7 @@
 -- to count how many valid ages in this table not null values only valid VALUES
 -- SELECT COUNT(age)
 -- DROM students;
+
+to only get unique values from a table 
+SELECT COUNT(DISTINCT departments)
+FROM students;
