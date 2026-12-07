@@ -39,6 +39,10 @@
 -- INSERT INTO students(id,name,age)
 -- VALUES(2,'Raniya',21);
 
--- to take record which is not equal to one condition
+-- to take another record which is not equal to one condition
 -- SELECT * FROM students
 -- WHERE age!=21;
+
+-- using logical and in sql
+-- SELECT * FROM students
+-- WHERE age=17 AND departments='computer commerce';
