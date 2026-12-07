@@ -146,3 +146,9 @@
 -- FROM students
 -- GROUP BY departments
 -- HAVING AVG(age)>30;
+
+-- using the group by and having doing the sum of age which students age are greater than 50
+-- SELECT departments,SUM(age)
+-- FROM students
+-- GROUP BY departments
+-- HAVING SUM(age)>50
