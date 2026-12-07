@@ -171,8 +171,14 @@
 -- GROUO BY departments
 -- HAVING AVG(age)>30,COUNT(*)>1;
 
-Find departments where the total age is greater than 50 OR the number of students is greater than 1.
+-- Find departments where the total age is greater than 50 OR the number of students is greater than 1.
 -- SELECT departments SUM(age),COUNT(*)
 -- FROM students
 -- GROUP BY departments
--- HAVING SUM(age)>50 OR  COUNT(*)>1;
+-- HAVING SUM(age)>50 OR  COUNT(*)>1
+
+-- Find the departments where the average age is between 20 and 50.
+--  SELECT depatments,AVG(age)
+--  FROM students
+--  GROUP BY depatments
+--  HAVING AVG(age)>=20 AND AVG(age)<=50;
