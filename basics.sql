@@ -66,4 +66,8 @@
 
 -- using LIKE in sql
 -- SELECT * FROM students
--- WHERE name LIKE '%s';
+-- WHERE name LIKE 'r%';
+
+-- using order by ascending in sql
+-- SELECT * FROM students
+-- ORDER BY age ASC;
