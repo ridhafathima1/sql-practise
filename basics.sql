@@ -182,3 +182,10 @@
 --  FROM students
 --  GROUP BY depatments
 --  HAVING AVG(age)>=20 AND AVG(age)<=50;
+
+-- Find the department with the highest average student age.
+-- SELECT departments,AVG(age)
+-- FROM students
+-- GROUP BY departments
+-- ORDER BY AVG(age) DESC
+-- LIMIT 1;
