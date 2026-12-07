@@ -195,4 +195,11 @@
 -- FROM students
 -- GROUP BY departments
 -- ORDER BY AVG(age) ASC;
--- LIMIT 1;
+-- LIMIT 2;
+
+Find the department with the highest total age.
+SELECT depatments,SUM(age)
+FROM students
+ GROUP BY depatments
+ORDER BY SUM(age) DESC
+LIMIT 1;
