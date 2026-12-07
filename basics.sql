@@ -54,3 +54,8 @@
 -- using logical not in sql
 -- SELECT * FROM students
 -- WHERE NOT depatments='humanities';
+
+-- using between in sql
+-- SELECT 8 FROM students
+-- WHERE age BETWEEN 17 AND 50
+-- it includes both boundary values also
