@@ -52,12 +52,12 @@
 -- WHERE age=17 or age=21;
 
 -- using logical not in sql
--- SELECT * FROM students
+-- SELECT * FROM students;
 -- WHERE NOT depatments='humanities';
 
 -- using between in sql
--- SELECT 8 FROM students
--- WHERE age BETWEEN 17 AND 50
+-- SELECT * FROM students
+-- WHERE age BETWEEN 17 AND 50;
 -- it includes both boundary values also
 
 -- using IN in sql
@@ -78,7 +78,7 @@
 
 -- to count how many students in a table
 -- SELECT COUNT(*)
--- FROM students
+-- FROM students;
 -- it includes null values also
 
 -- to count how many valid ages in this table not null values only valid VALUES
@@ -113,9 +113,14 @@
 -- to group by count of departments
 -- SELECT depatment,COUNT(*)
 -- FROM students
--- GROUP BY departments
+-- GROUP BY departments;
 
 -- to group by sum of age
 -- SELECT departments,SUM(age)
 -- FROM students
--- GROUP BY departments
+-- GROUP BY departments;
+
+-- to group by average of age in each department
+-- SELECT departments,AVG(age)
+-- FROM students
+-- GROUP BY departments;
