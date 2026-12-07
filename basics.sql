@@ -71,3 +71,7 @@
 -- using order by ascending in sql
 -- SELECT * FROM students
 -- ORDER BY age ASC;
+
+-- using order by descending in sql
+-- SELECT * FROM students
+-- ORDER BY AGE DESC;
