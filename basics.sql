@@ -189,3 +189,10 @@
 -- GROUP BY departments
 -- ORDER BY AVG(age) DESC
 -- LIMIT 1;
+
+-- Find the two departments with the lowest average student age
+-- SELECT departments,AVG(age)
+-- FROM students
+-- GROUP BY departments
+-- ORDER BY AVG(age) ASC;
+-- LIMIT 1;
