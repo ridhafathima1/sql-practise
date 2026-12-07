@@ -134,3 +134,10 @@
 -- SELECT departments,MAX(age)
 -- FROM students
 -- GROUP BY departments;
+
+-- using having with group by and and count the departments than 1 
+-- SELECT departments,COUNT(*)
+-- FROM students
+-- GROUP BY departments
+-- HAVING COUNT(*)>1;
+
