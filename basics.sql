@@ -152,3 +152,9 @@
 -- FROM students
 -- GROUP BY departments
 -- HAVING SUM(age)>50
+
+using the group by and having for doing the min of age and which studemts are lessthan 18
+SELECT departments,MIN(age)
+FROM students
+GROUP BY departments
+HAVING MIN(age)<18;
