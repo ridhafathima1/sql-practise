@@ -80,3 +80,7 @@
 -- SELECT COUNT(*)
 -- FROM students
 -- it includes null values also
+
+-- to count how many valid ages in this table not null values only valid VALUES
+-- SELECT COUNT(age)
+-- DROM students;
