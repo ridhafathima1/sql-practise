@@ -130,3 +130,7 @@
 -- FROM students
 -- GROUP BY departments;
 
+-- to group by maximum of age in each department
+-- SELECT departments,MAX(age)
+-- FROM students
+-- GROUP BY departments;
