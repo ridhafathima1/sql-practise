@@ -223,8 +223,14 @@
 -- GROUP BY depatments
 -- ORDER BY AVG(age) DESC;
 
-Find the total number of students and the average age of all students in a single query.
-SELECT COUNT(*),AVG(age)
-FROM students;
+-- Find the total number of students and the average age of all students in a single query.
+-- SELECT COUNT(*),AVG(age)
+-- FROM students;
+
+-- Find the total age, minimum age and maximum age of all students in a single query.
+-- SELECT SUM(age),MIN(age),MAX(age)
+-- FROM students;
+
+
 
 
