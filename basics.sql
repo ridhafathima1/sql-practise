@@ -231,8 +231,11 @@
 -- SELECT SUM(age),MIN(age),MAX(age)
 -- FROM students;
 
-Find the number of students whose age is greater than 18.
-SELECT COUNT(DISTINCT depatments)
-FROM students;
+-- Find the number of unique departments in the students table.
+-- SELECT COUNT(DISTINCT depatments)
+-- FROM students;
 
-
+-- Find the average age of students whose department is Computer Commerce.
+-- SELECT AVG(age)
+-- FROM students
+-- WHERE depatments='computer commerce'
