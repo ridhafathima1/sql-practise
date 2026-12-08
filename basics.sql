@@ -217,8 +217,14 @@
 -- GROUP BY depatments
 -- ORDER BY depatments ASC;
 
-Find the average age of students in each department and arrange the results from highest average to lowest average.
-SELECT depatments,AVG(age)
-FROM students
-GROUP BY depatments
-ORDER BY AVG(age) DESC;
+-- Find the average age of students in each department and arrange the results from highest average to lowest average.
+-- SELECT depatments,AVG(age)
+-- FROM students
+-- GROUP BY depatments
+-- ORDER BY AVG(age) DESC;
+
+Find the total number of students and the average age of all students in a single query.
+SELECT COUNT(*),AVG(age)
+FROM students;
+
+
