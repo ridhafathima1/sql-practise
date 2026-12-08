@@ -231,6 +231,8 @@
 -- SELECT SUM(age),MIN(age),MAX(age)
 -- FROM students;
 
-
+Find the number of students whose age is greater than 18.
+SELECT COUNT(DISTINCT depatments)
+FROM students;
 
 
