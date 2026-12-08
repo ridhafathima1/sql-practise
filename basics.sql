@@ -210,3 +210,9 @@
 -- GROUP BY depatments
 -- ORDER BY COUNT(*) DESC
 -- LIMIT 3;
+
+-- Find the number of students in each department and display the departments alphabetically.
+-- SELECT depatments,COUNT(*)
+-- FROM students
+-- GROUP BY depatments
+-- ORDER BY depatments ASC;
