@@ -239,3 +239,12 @@
 -- SELECT AVG(age)
 -- FROM students
 -- WHERE depatments='computer commerce'
+
+-- PRACTICALS OF JOIN
+-- combine two tables name and mark
+-- first you need to create two table so i created one table names student it includes id and name of some students and then i created another table called mark it contain the mark and id only so there we are gonna do the combining the student name with the other table mark so i am only giving the part of code to combine the data using the join in sql 
+-- SELECT student.name,mark.mark (select data from the both tables that we want to combine)
+-- FROM student (give the first table name)
+-- JOIN mark(give the second table name)
+-- ON student.id=mark.student_id(this condition is used to chech the id in the first table is similiar to thr id in the second table)
+
