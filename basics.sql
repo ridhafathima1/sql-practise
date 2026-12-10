@@ -250,3 +250,7 @@
 
 -- if we want to take or get every databases that we created we can give the command
 -- \dt
+
+-- to connect to postgres
+-- \c postgres
+
