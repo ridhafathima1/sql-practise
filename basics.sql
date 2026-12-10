@@ -254,3 +254,5 @@
 -- to connect to postgres
 -- \c postgres
 
+to get every tables that we created 
+\dt
