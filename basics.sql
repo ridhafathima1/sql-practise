@@ -248,3 +248,5 @@
 -- JOIN mark(give the second table name)
 -- ON student.id=mark.student_id(this condition is used to chech the id in the first table is similiar to thr id in the second table)
 
+-- if we want to take or get every databases that we created we can give the command
+-- \dt
