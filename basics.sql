@@ -257,9 +257,15 @@
 -- to get every tables that we created 
 -- \dt
 
- convert a table into 1nf
- INSERT INTO students
- VALUES(1,'RIDHA','SQL'),
- (2,'RIDHA','PYTHON'),
- (3,'RANIYA','JAVA'),
- (4,'RANIYA','REACT');
+--  convert a table into 1nf
+--  INSERT INTO students
+--  VALUES(1,'RIDHA','SQL'),
+--  (2,'RIDHA','PYTHON'),
+--  (3,'RANIYA','JAVA'),
+--  (4,'RANIYA','REACT');
+
+-- example of denormalization
+-- SELECT student.student_id,student.student_name,courses.courses_name
+-- FROM student
+-- JOIN courses
+-- ON student.student_id=courses.courses_name
