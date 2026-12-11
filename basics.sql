@@ -254,5 +254,12 @@
 -- to connect to postgres
 -- \c postgres
 
-to get every tables that we created 
-\dt
+-- to get every tables that we created 
+-- \dt
+
+ convert a table into 1nf
+ INSERT INTO students
+ VALUES(1,'RIDHA','SQL'),
+ (2,'RIDHA','PYTHON'),
+ (3,'RANIYA','JAVA'),
+ (4,'RANIYA','REACT');
