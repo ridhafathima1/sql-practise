@@ -269,3 +269,8 @@
 -- FROM student
 -- JOIN courses
 -- ON student.student_id=courses.courses_name
+ 
+ TO ADD COLUMN INTO A TABLE
+ ALTER TABLE student
+ ADD COLUMN emil VARCHAR(50);
+ 
